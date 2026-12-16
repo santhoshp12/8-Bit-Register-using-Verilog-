@@ -105,14 +105,6 @@ iii.	If load is low, q retains its previous value.
 a.	In the waveform window, export the waveform as a .png or .pdf by selecting
  q based on clk, rst, and load signals.
 
-6.	Verify the Simulation:
-a.	Check the Waveform:
-i.	When rst is asserted (high), q should reset to 00000000.
-ii.	When load is high, d should transfer to q on the next rising edge of clk.
-iii.	If load is low, q retains its previous value.
-
-8.	Export the Waveform (Optional):
-a.	In the waveform window, export the waveform as a .png or .pdf by selecting
 ## Output:
 <img width="1050" height="592" alt="image" src="https://github.com/user-attachments/assets/c97bea96-6349-4591-83fb-472750fcdf43" />
 
